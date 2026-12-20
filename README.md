@@ -1,16 +1,23 @@
-## Hi there 👋
+# AmirMohammad Hemmati
 
-<!--
-**parhamhmtt/parhamhmtt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study computer engineering at the University of Guilan in Rasht, Iran. I build perception systems for robots, tools for Persian language research, and software for sharing files across devices.
 
-Here are some ideas to get you started:
+**[Explore my interactive portfolio](https://parhamhmtt.github.io/)** · [Research](https://parhamhmtt.github.io/research.html) · [Résumé](https://parhamhmtt.github.io/resume.html) · [LinkedIn](https://linkedin.com/in/amirmdhemmati)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Auren · Lane tracking for an urban robot
+
+[![Auren dashboard showing lane boundaries, overhead view and a rolling road model](https://raw.githubusercontent.com/parhamhmtt/orbital-portfolio/main/assets/previews/auren-lane-detection.webp)](https://github.com/parhamhmtt/auren-lane-detection)
+
+What happens when one lane marking disappears? For our RoboCup Iran Open robot, I worked on a vision pipeline that turns camera frames into a path for steering. It projects road markings into a bird’s-eye view, pairs the boundaries and estimates a centerline. When one edge disappears, it can use the remaining edge and geometry from recent frames.
+
+[Read the case study](https://parhamhmtt.github.io/auren-lane-detection.html) · [Inspect the Python and OpenCV code](https://github.com/parhamhmtt/auren-lane-detection)
+
+## Selected projects
+
+| Project | Engineering decision |
+| --- | --- |
+| [ParTab](https://github.com/parhamhmtt/ParTab) | Send files over HTTP and stream progress separately with server-sent events so a phone can follow a transfer without polling. |
+| [Screenplay Annotation Tool](https://github.com/parhamhmtt/screenplay-annotation-tool) | Give reviewers separate labels for a character’s emotional state and the sentiment expressed in a line of dialogue. |
+| [Orbital Archive](https://github.com/parhamhmtt/orbital-portfolio) | Map each orbiting planet to a keyboard-accessible HTML button and reposition the labels as the camera moves. |
+
+[Browse all 15 projects](https://parhamhmtt.github.io/projects.html)
